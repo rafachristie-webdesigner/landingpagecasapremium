@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://imobiliariacasapremium.rafachristiedesigner.com.br/sitemap_index.xml
